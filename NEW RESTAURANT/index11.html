@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenLeaf Restaurant</title>
+  <link rel="stylesheet" href="style11.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>GreenLeaf Restaurant</h1>
+    <nav>
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reservation">Reservations</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Welcome to GreenLeaf</h2>
+    <p>Delicious food, cozy ambiance, and unforgettable dining experiences.</p>
+    <button onclick="scrollToReservation()">Book a Table</button>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-items">
+      <div class="item">
+        <h3>Margherita Pizza</h3>
+        <p>Classic delight with mozzarella & basil</p>
+        <span>$12</span>
+      </div>
+      <div class="item">
+        <h3>Pasta Alfredo</h3>
+        <p>Creamy white sauce with parmesan</p>
+        <span>$15</span>
+      </div>
+      <div class="item">
+        <h3>Veggie Burger</h3>
+        <p>Loaded with fresh veggies & cheese</p>
+        <span>$10</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation Section -->
+  <section id="reservation">
+    <h2>Book Your Table</h2>
+    <form id="reservationForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="date" required>
+      <input type="time" required>
+      <input type="number" placeholder="Guests" min="1" required>
+      <button type="submit">Reserve Now</button>
+    </form>
+    <p id="confirmation"></p>
+  </section>
+
+  <!-- Events Section -->
+  <section id="events">
+    <h2>Upcoming Events</h2>
+    <ul>
+      <li>🎶 Live Music Night - Sept 20</li>
+      <li>🍷 Wine Tasting - Oct 5</li>
+      <li>🎃 Halloween Special - Oct 31</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 123 Main Street, City</p>
+    <p>📞 +1 234 567 890</p>
+    <p>📧 info@greenleaf.com</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 GreenLeaf Restaurant. All rights reserved.</p>
+  </footer>
+
+  <script src="script11.js"></script>
+</body>
+</html>
